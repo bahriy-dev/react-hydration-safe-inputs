@@ -1,11 +1,11 @@
-# hydration-safe-inputs
+# Hydration-safe inputs for React
+
+Keep text entered before hydration and prevent premature form submission in server-rendered React apps.
+
+[Installation](#install) · [Usage examples](#usage) · [Component API](#api)
 
 [![CI](https://github.com/bahriy-dev/react-hydration-safe-inputs/actions/workflows/ci.yml/badge.svg)](https://github.com/bahriy-dev/react-hydration-safe-inputs/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![React 18+](https://img.shields.io/badge/react-18%2B-61dafb)
-
-**Keep what users type before React hydrates.** Drop-in `<input>`, `<textarea>` and submit button for server-rendered
-React apps (Next.js, Remix, React Router).
 
 ## The bug
 
